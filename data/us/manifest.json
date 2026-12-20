@@ -1,0 +1,197 @@
+{
+  "dataset": "us_daily_ohlcv",
+  "description": "US listed stocks daily OHLCV + dividend/split-adjusted close, year-partitioned Parquet",
+  "source": "Yahoo Finance chart API (daily OHLCV + adjclose), cached 2026-12-13",
+  "generated": "2026-12-21",
+  "coverage": {
+    "tickers": 5438,
+    "rows": 13264976,
+    "date_min": "2010-01-04",
+    "date_max": "2026-12-11",
+    "note": "2010-2012 contain only 3 index/ETF tickers; full universe coverage starts 2013-01-02"
+  },
+  "schema": [
+    {
+      "name": "date",
+      "type": "date"
+    },
+    {
+      "name": "ticker",
+      "type": "string"
+    },
+    {
+      "name": "open",
+      "type": "float32",
+      "note": "unadjusted"
+    },
+    {
+      "name": "high",
+      "type": "float32",
+      "note": "unadjusted"
+    },
+    {
+      "name": "low",
+      "type": "float32",
+      "note": "unadjusted"
+    },
+    {
+      "name": "close",
+      "type": "float32",
+      "note": "unadjusted"
+    },
+    {
+      "name": "adj_close",
+      "type": "float32",
+      "note": "dividend/split adjusted close; use adj_close/close as adjustment factor for OHLC"
+    },
+    {
+      "name": "volume",
+      "type": "int64"
+    }
+  ],
+  "files": [
+    {
+      "path": "data/us/year=2010.parquet",
+      "year": 2010,
+      "rows": 683,
+      "tickers": 3,
+      "bytes": 23231,
+      "sha256": "3a482992db77cde3a72d5de8323b14754fb1f76c62da9cb63a7c22f31ca6b47d"
+    },
+    {
+      "path": "data/us/year=2011.parquet",
+      "year": 2011,
+      "rows": 756,
+      "tickers": 3,
+      "bytes": 25486,
+      "sha256": "7e635f47b57d40a9a1475759a28039492e621f2b7d9300cb3d762e87a0d19620"
+    },
+    {
+      "path": "data/us/year=2012.parquet",
+      "year": 2012,
+      "rows": 750,
+      "tickers": 3,
+      "bytes": 24881,
+      "sha256": "e867b0fa781a251073a0359a0c14f6579664c16d636e2b65a17a25a9b677e13a"
+    },
+    {
+      "path": "data/us/year=2013.parquet",
+      "year": 2013,
+      "rows": 653436,
+      "tickers": 2651,
+      "bytes": 12136358,
+      "sha256": "95cc91a6a908e4947f492a6f0137a3a0a634f27d734742f449a2872d712e7890"
+    },
+    {
+      "path": "data/us/year=2014.parquet",
+      "year": 2014,
+      "rows": 688938,
+      "tickers": 2805,
+      "bytes": 12762310,
+      "sha256": "26a44764595ca5fd759d4f9fcb413548dd89fc1f33b4658581e8dc8863b801f2"
+    },
+    {
+      "path": "data/us/year=2015.parquet",
+      "year": 2015,
+      "rows": 723634,
+      "tickers": 2936,
+      "bytes": 13253686,
+      "sha256": "5a92c85ff4def8e79eed8acdfaafc697f640b53bdab8d7af5e24bf87574be83c"
+    },
+    {
+      "path": "data/us/year=2016.parquet",
+      "year": 2016,
+      "rows": 749692,
+      "tickers": 3031,
+      "bytes": 13514012,
+      "sha256": "db3d0267b5a09229021e9a9f781d1a9834482f825e5a922c1e08f96966abd2ee"
+    },
+    {
+      "path": "data/us/year=2017.parquet",
+      "year": 2017,
+      "rows": 777859,
+      "tickers": 3177,
+      "bytes": 13874381,
+      "sha256": "d98e37fbaccd1c065310bf2830266b452323e91bce4cc60630fe80e882623093"
+    },
+    {
+      "path": "data/us/year=2018.parquet",
+      "year": 2018,
+      "rows": 825055,
+      "tickers": 3379,
+      "bytes": 14967906,
+      "sha256": "f53fb528ba1cdeda826202bb31e4a91afcd004ceb46764a105e1e5769d8719b0"
+    },
+    {
+      "path": "data/us/year=2019.parquet",
+      "year": 2019,
+      "rows": 874798,
+      "tickers": 3561,
+      "bytes": 15772313,
+      "sha256": "fc82e24ffe57f6cf1b8e32aa667aff38f479c3a36dbbb24989b77d4ec9655143"
+    },
+    {
+      "path": "data/us/year=2020.parquet",
+      "year": 2020,
+      "rows": 928059,
+      "tickers": 3849,
+      "bytes": 16932967,
+      "sha256": "ef399ec7192983280bd18daac17f2892bb3192e0c806d8783a5d1e0b2ba00501"
+    },
+    {
+      "path": "data/us/year=2021.parquet",
+      "year": 2021,
+      "rows": 1037913,
+      "tickers": 4348,
+      "bytes": 19813320,
+      "sha256": "132d9d5ba1042db979f4cf9643cff6b8c915aaf18d02c1f213d25eff001429d0"
+    },
+    {
+      "path": "data/us/year=2022.parquet",
+      "year": 2022,
+      "rows": 1116125,
+      "tickers": 4512,
+      "bytes": 20698104,
+      "sha256": "a9725c43708ac97bac86558de54f5f3aa07117cf5704ec093af43b5dbb571172"
+    },
+    {
+      "path": "data/us/year=2023.parquet",
+      "year": 2023,
+      "rows": 1148644,
+      "tickers": 4676,
+      "bytes": 20959618,
+      "sha256": "67fbb68e9f2224a57531c5e43ff3c5e5d561c3f9fd658d4b5c22a1e4fa371092"
+    },
+    {
+      "path": "data/us/year=2024.parquet",
+      "year": 2024,
+      "rows": 1208202,
+      "tickers": 4916,
+      "bytes": 21928075,
+      "sha256": "c2354f69be1ecf6ef3b1c1d17ba07d55c1aa65d86363ab63d4493c0502c8f5dc"
+    },
+    {
+      "path": "data/us/year=2025.parquet",
+      "year": 2025,
+      "rows": 1265197,
+      "tickers": 5190,
+      "bytes": 22771356,
+      "sha256": "a3edf9a1c75385a112739a57083943369bb67b85fe51036c61ccd3fa4267f723"
+    },
+    {
+      "path": "data/us/year=2026.parquet",
+      "year": 2026,
+      "rows": 1265235,
+      "tickers": 5438,
+      "bytes": 22224996,
+      "sha256": "a7ecfceeabf8be5bbfb1733395d222c77bd6b413eed9ff2b04e53985359c0f2a"
+    }
+  ],
+  "universe": "universe.csv (ticker, name, market_cap, market_cap_band, sector, industry; market cap is a current snapshot, not point-in-time)",
+  "url_template": "https://raw.githubusercontent.com/GRW1107s/stock-dashboard-data-us/main/data/us/year={year}.parquet",
+  "caveats": [
+    "Survivorship bias: only currently listed tickers; delisted names are absent",
+    "market_cap in universe.csv is a current snapshot, not historical point-in-time",
+    "Prices are float32; sufficient for backtests, not for tick-exact accounting"
+  ]
+}
